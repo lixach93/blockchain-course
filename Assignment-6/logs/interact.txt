@@ -1,0 +1,7 @@
+Owner: 0x1927334254f83Ad840bd60e7127F807AA23c082D
+Recipient: 0x1Cf017a22d7f4C547774fcEa32D37bd544FaaC8F
+Mint transaction: 0x027d11261aa999d5c656ff6e97a7589d16b7739adb5c368f40415b84ec291059
+Transfer transaction: 0x0e11d2b675c826ddacf5648c8ff83f3771f2a38dd67f02ff3335470b817fedaf
+Owner balance: 999750.0
+Recipient balance: 1250.0
+PS C:\Development\blockchanin\Assignment-6>

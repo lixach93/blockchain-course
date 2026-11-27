@@ -1,0 +1,6 @@
+Deploying with account: 0x1927334254f83Ad840bd60e7127F807AA23c082D
+WARNING: hre.network.connect() is deprecated and will be removed in a future version. Use hre.network.create() or hre.network.getOrCreate() instead.
+V1 implementation: 0x521Dc0825227B5F83Cf4C7F52668369F3d6903Ac
+Proxy address: 0x2e25B778e34f9daB9610f050C55417C27fA79389
+Initial balance: 1000000.0
+PS C:\Development\blockchanin\Assignment-6>

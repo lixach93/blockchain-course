@@ -1,0 +1,11 @@
+Upgrade owner: 0x1927334254f83Ad840bd60e7127F807AA23c082D
+WARNING: hre.network.connect() is deprecated and will be removed in a future version. Use hre.network.create() or hre.network.getOrCreate() instead.
+Owner balance before: 999750.0
+Recipient balance before: 1250.0
+V2 implementation: 0x0580537970393337CF00C886eDCC71abA1761AaE
+Upgrade transaction: 0x1bdf95a5a27fdf7b4230aaabe927243ce4a577f705e2a11782c316ed1be1c3ad
+Contract version: V2
+Owner balance after: 999750.0
+Recipient balance after: 1250.0
+Proxy address after upgrade: 0x2e25B778e34f9daB9610f050C55417C27fA79389
+PS C:\Development\blockchanin\Assignment-6>
