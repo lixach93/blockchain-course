@@ -1,0 +1,14 @@
+Deploying from: 0x1927334254f83Ad840bd60e7127F807AA23c082D
+Owners: [
+  '0x1927334254f83Ad840bd60e7127F807AA23c082D',
+  '0x1Cf017a22d7f4C547774fcEa32D37bd544FaaC8F',
+  '0x865edaac6f7e13B37516c9EcFfdFFaec9462e378'
+]
+Required confirmations: 2
+WARNING: hre.network.connect() is deprecated and will be removed in a future version. Use hre.network.create() or hre.network.getOrCreate() instead.
+
+MultiSigWallet deployed successfully!
+Contract address: 0x6De7a2dD1279c8B26eBBaA935B2e2837043FFF40
+Transaction hash: 0xec6ec7ecef114b29d3d5d82005a632395cec489d6438a1cf1a7ca84aff9dfeeb
+Network: Sepolia
+

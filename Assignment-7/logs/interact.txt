@@ -1,0 +1,31 @@
+alex@alex-HP-ProBook-450-G7:~/IdeaProjects/blockchain-course/Assignment-7$ npx hardhat run scripts/interact.ts --network sepolia
+
+Owner 1: 0x1927334254f83Ad840bd60e7127F807AA23c082D
+Owner 2: 0x1Cf017a22d7f4C547774fcEa32D37bd544FaaC8F
+Owner 3: 0x865edaac6f7e13B37516c9EcFfdFFaec9462e378
+
+2. Depositing 0.01 ETH into MultiSig Wallet...
+WARNING: hre.network.connect() is deprecated and will be removed in a future version. Use hre.network.create() or hre.network.getOrCreate() instead.
+Deposit transaction: 0xe8bd3f29b748f84a9339b06a3912540b3d6d81dec346b99d2659f7f54cfd645a
+
+3. Submitting payment request...
+Submitted transaction: 0x1d5178ee61674144a054498c551c4d5242f05b5384a5f5e16381c2d9014a1456
+Transaction ID: 0
+
+4. Owner 1 confirms...
+Owner 1 confirmation: 0xdb6f783517b5bad9cc251a3c407ee292ee4b65fd8d01ae64718be1cd71ae38aa
+
+5. Owner 2 confirms...
+Owner 2 confirmation: 0xe674fd0090a34b82619b1d17a70ddb631dc2ddcb70de758b48933a964f5abe86
+
+6. Executing payment...
+Execution transaction: 0xb855f5c714722d36bfee1b75bd79a6b088828ac6f6f007013674169046ed9201
+
+--- FINAL RESULT ---
+Executed: true
+Confirmations: 2
+Recipient: 0x865edaac6f7e13B37516c9EcFfdFFaec9462e378
+Amount: 0.001 ETH
+Remaining wallet balance: 0.009 ETH
+
+MultiSig payment completed successfully!
